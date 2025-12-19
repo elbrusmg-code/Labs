@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../BankcAcc/BankcAcc.csproj" />
+  <Project Path="../Customer/Customer.csproj" />
+  <Project Path="../ExceptionHandling/ExceptionHandling.csproj" />
+  <Project Path="Labbb6.csproj" />
+</Solution>
